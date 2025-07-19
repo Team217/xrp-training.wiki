@@ -1,4 +1,3 @@
-# Lesson 1: Basic XRP Drive
 This first lesson is going to take you through the simplest form of a command based drive using the XRP robot. This same structure and example can be applied to any full size FRC robot as well.
 
 ## Create XRP Drivebase Subsystem
